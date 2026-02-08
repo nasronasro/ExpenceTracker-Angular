@@ -1,0 +1,25 @@
+.expences {
+  background-color: #1e1e1e;
+  color: #eaeaea;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.expences:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.8);
+}
+
+.expences h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  color: #ffffff;
+}
+
+.expences p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  color: #bdbdbd;
+}

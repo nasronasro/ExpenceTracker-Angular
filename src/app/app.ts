@@ -1,12 +1,14 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Title } from './title/title';
+import { ExpenseList } from "./features/expenses/components/expense-list/expense-list";
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Title, ExpenseList],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected title = 'Expenses App';
+  title : string = 'my app';
 }

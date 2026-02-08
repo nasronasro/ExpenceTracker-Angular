@@ -1,0 +1,9 @@
+<app-expense-form (save)="addExpense($event)" />
+
+<div class="expences-list">
+    @for (expence of expences; track expence) {
+        <app-expense-card 
+        [expense]="expence" />
+}
+
+</div>
